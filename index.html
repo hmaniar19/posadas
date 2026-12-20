@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="es" data-lang="both">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Las Posadas · Novena bilingüe</title>
+<meta name="description" content="Novena de las Posadas en español e inglés: oraciones, Pedir Posada, letanía, reflexión de cada día, piñata y villancicos. Bilingual Posada novena with prayers and carols.">
+<meta name="theme-color" content="#1d1f3d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Posadas">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Las Posadas · Novena bilingüe">
+<meta property="og:description" content="Oraciones, Pedir Posada, piñata y villancicos en español e inglés · Prayers, songs and carols in Spanish and English">
+<meta property="og:image" content="https://hmaniar19.github.io/posadas/og.png">
+<meta property="og:url" content="https://hmaniar19.github.io/posadas/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --fs:1;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --bg:oklch(0.985 0.008 85);
+  --surface:oklch(0.96 0.014 85);
+  --surface-2:oklch(0.93 0.02 85);
+  --ink:oklch(0.24 0.035 275);
+  --ink-2:oklch(0.42 0.03 275);
+  --ink-3:oklch(0.55 0.025 275);
+  --line:oklch(0.87 0.02 85);
+  --accent:oklch(0.53 0.19 25);
+  --accent-ink:oklch(0.99 0.01 85);
+  --gold:oklch(0.6 0.13 75);
+  --out:oklch(0.52 0.13 55);
+  --in:oklch(0.48 0.12 250);
+  --all:oklch(0.5 0.12 155);
+  --head-bg:oklch(0.985 0.008 85 / 0.86);
+  --pp1:oklch(0.66 0.2 0);--pp2:oklch(0.74 0.16 55);--pp3:oklch(0.84 0.15 95);--pp4:oklch(0.66 0.15 155);--pp5:oklch(0.6 0.15 245);--pp6:oklch(0.56 0.18 305);
+  color-scheme:light;
+}
+:root[data-theme=dark]{
+  --bg:oklch(0.2 0.035 275);--surface:oklch(0.245 0.04 275);--surface-2:oklch(0.29 0.045 275);
+  --ink:oklch(0.95 0.014 85);--ink-2:oklch(0.82 0.025 85);--ink-3:oklch(0.68 0.03 275);
+  --line:oklch(0.33 0.04 275);--accent:oklch(0.7 0.17 25);--accent-ink:oklch(0.18 0.03 275);
+  --gold:oklch(0.84 0.13 85);--out:oklch(0.83 0.12 70);--in:oklch(0.8 0.1 240);--all:oklch(0.82 0.12 155);
+  --head-bg:oklch(0.2 0.035 275 / 0.84);color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:oklch(0.2 0.035 275);--surface:oklch(0.245 0.04 275);--surface-2:oklch(0.29 0.045 275);
+  --ink:oklch(0.95 0.014 85);--ink-2:oklch(0.82 0.025 85);--ink-3:oklch(0.68 0.03 275);
+  --line:oklch(0.33 0.04 275);--accent:oklch(0.7 0.17 25);--accent-ink:oklch(0.18 0.03 275);
+  --gold:oklch(0.84 0.13 85);--out:oklch(0.83 0.12 70);--in:oklch(0.8 0.1 240);--all:oklch(0.82 0.12 155);
+  --head-bg:oklch(0.2 0.035 275 / 0.84);color-scheme:dark;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:7.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 calc(18px*var(--fs))/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+header.top{position:sticky;top:0;z-index:20;background:var(--head-bg);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:.5rem;padding:.5rem max(.75rem,env(safe-area-inset-right)) .5rem max(.75rem,env(safe-area-inset-left));max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;font:600 1.05rem/1 var(--serif);margin-right:auto;min-width:0}
+.brand svg{width:30px;height:30px;flex:none}
+@media (max-width:440px){.brand span{display:none}}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:.45rem .7rem;border-radius:999px;font-size:15px;font-weight:600;color:var(--ink-2);min-height:38px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px oklch(0 0 0/.12),0 2px 8px oklch(0 0 0/.06)}
+.ib{border:0;background:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;cursor:pointer;color:var(--ink-2);flex:none}
+.ib:hover{background:var(--surface-2);color:var(--ink)}
+.ib svg{width:22px;height:22px}
+nav.toc{display:flex;gap:.4rem;overflow-x:auto;padding:.1rem .75rem .6rem;max-width:1240px;margin:0 auto;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--ink-2);padding:.42rem .8rem;border-radius:999px;background:var(--surface);white-space:nowrap}
+nav.toc a[aria-current=true]{background:var(--ink);color:var(--bg)}
+
+main{max-width:760px;margin:0 auto;padding:0 1.1rem 5rem}
+:root[data-lang=both] main{max-width:1180px}
+
+.hero{padding:0 0 2rem;text-align:center}
+.picado{display:block;width:100%;height:84px;margin-bottom:1.2rem}
+.hero .kick{font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.hero h1{font:600 clamp(2.6rem,10vw,4.6rem)/1 var(--serif);margin:.35rem 0 .6rem;letter-spacing:-.01em}
+.hero .sub{color:var(--ink-2);font-size:1.05em;max-width:34em;margin:0 auto}
+.hero .sub span,.hero .kick span{display:block}
+:root[data-lang=both] .btn .en::before,:root[data-lang=both] .listen .en::before{content:"· ";opacity:.7}
+:root[data-lang=both] .today b .en::before,:root[data-lang=both] .day-top .d .en::before{content:" · ";opacity:.7}
+:root[data-lang=both] .btn .en{font-weight:500}
+.today small>span{display:block}
+.today{display:flex;align-items:center;gap:1rem;text-align:left;max-width:520px;margin:1.6rem auto 0;padding:1rem 1.1rem;border-radius:18px;background:var(--surface);text-decoration:none;box-shadow:inset 0 1px 0 oklch(1 0 0/.06)}
+.today .num{font:600 2.4rem/1 var(--serif);color:var(--gold);min-width:2.2ch;text-align:center}
+.today b{display:block;font:600 1.15rem/1.25 var(--serif);margin:.15rem 0}
+:root[data-lang=both] .today small .en{opacity:.75}
+.today small{color:var(--ink-2);font-size:.85em}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.3rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.7rem 1.15rem;min-height:46px;font-weight:650;font-size:16px;text-decoration:none;cursor:pointer;background:var(--surface-2);color:var(--ink)}
+.btn svg{width:20px;height:20px}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:active{transform:scale(.97)}
+
+section.sec{padding-top:2.4rem}
+.sec-head{border-top:1px solid var(--line);padding-top:1.6rem;margin-bottom:1.2rem}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.kicker .en::before{content:" · "}
+:root[data-lang=en] .kicker .en::before{content:none}
+h2{font:600 clamp(1.8rem,6vw,2.4rem)/1.1 var(--serif);margin:.3rem 0 0}
+h2 .en{display:block;font-size:.62em;color:var(--ink-2);font-weight:500;margin-top:.25rem}
+:root[data-lang=en] h2 .en{font-size:1em;color:var(--ink)}
+h3{font:600 1.35em/1.2 var(--serif);margin:2rem 0 .4rem}
+h3 .en{color:var(--ink-2);font-weight:500}
+h3 .en::before{content:" · "}
+:root[data-lang=en] h3 .en{color:var(--ink)}
+:root[data-lang=en] h3 .en::before{content:none}
+h4.cue{font:700 13px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:2rem 0 .8rem;text-align:center}
+
+:root[data-lang=es] .en,:root[data-lang=en] .es,:root[data-lang=both] .one .en{display:none!important}
+.pair{display:grid;gap:.15rem 2.2rem;margin:0}
+.pair>*{margin:0}
+:root[data-lang=both] .pair>.en{color:var(--ink-2);font-style:italic}
+@container body (min-width:760px){:root[data-lang=both] .pair{grid-template-columns:1fr 1fr}}
+main{container:body/inline-size}
+p.pair,.pair p{margin:.8rem 0}
+.prose{margin:1rem 0}
+.prose .es,.prose .en{margin:0 0 .5rem}
+
+.note{background:var(--surface);border-radius:14px;padding:.9rem 1.05rem;margin:1.1rem 0;font-size:.92em}
+.note .pair{gap:.4rem 2.2rem}
+
+.stanza{margin:1.1rem 0;padding:.15rem 0 .15rem 1rem;border-left:3px solid var(--line)}
+.stanza .lines{line-height:1.5;font-size:1.04em}
+.stanza .lines.pair{gap:.55rem 2.2rem}
+.tag{display:inline-flex;flex-wrap:wrap;gap:0 .35rem;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.35rem;color:var(--ink-3)}
+.tag .en{font-style:normal}
+:root[data-lang=both] .tag .en::before{content:"/ ";opacity:.6}
+.role-out{border-color:var(--out)}.role-out .tag{color:var(--out)}
+.role-in{border-color:var(--in)}.role-in .tag{color:var(--in)}
+.role-all{border-color:var(--all)}.role-all .tag{color:var(--all)}
+.role-chorus{border-color:var(--gold)}.role-chorus .tag{color:var(--gold)}
+.role-chorus .lines{font-weight:600}
+.role-verse{border-color:var(--line)}
+.prayer .tag{font:600 1.15rem/1.2 var(--serif);text-transform:none;letter-spacing:0;color:var(--ink)}
+.prayer.role-all{border-color:var(--gold)}
+
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:1rem 0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.2rem 1fr;gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{content:counter(s);font:600 1.25rem/1.3 var(--serif);color:var(--gold);text-align:right}
+ol.steps .pair{gap:.15rem 2rem}
+
+.lit{margin:1rem 0;padding:0;list-style:none}
+.lit li{padding:.38rem 0;border-bottom:1px dashed var(--line)}
+.lit li:last-child{border-bottom:0}
+.lit .r{color:var(--accent);font-weight:600;white-space:normal}
+.lit .r::before{content:"— ";color:var(--ink-3);font-weight:400}
+
+.days{display:flex;gap:.45rem;overflow-x:auto;padding:.2rem 0 .8rem;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.days button{flex:none;border:0;cursor:pointer;background:var(--surface);border-radius:14px;padding:.5rem .65rem;min-width:62px;text-align:center}
+.days button b{display:block;font:600 1.3rem/1.1 var(--serif)}
+.days button small{font-size:12px;color:var(--ink-3);font-weight:600}
+.days button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.days button[aria-pressed=true] small{color:inherit;opacity:.75}
+.days button.is-today:not([aria-pressed=true]){box-shadow:inset 0 0 0 2px var(--gold)}
+.day{display:none}
+.day.on{display:block}
+.day-top{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin:.6rem 0 .2rem}
+.day-top .d{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.virtue{font:600 clamp(2rem,7vw,2.8rem)/1.1 var(--serif);margin:.1rem 0 .1rem;color:var(--gold)}
+.virtue .en{font-style:normal!important;color:var(--ink-2)}
+:root[data-lang=both] .virtue .en::before{content:"· "}
+.virtue.pair{display:flex;flex-wrap:wrap;gap:0 .6rem;align-items:baseline}
+.virtue.pair>.en{font-size:.6em}
+:root[data-lang=en] .virtue.pair>.en{font-size:1em;color:var(--gold)}
+.scene{color:var(--ink-2);margin:.2rem 0 1rem;font-size:.95em}
+.qa{display:grid;gap:.8rem;margin-top:1.2rem}
+.qa .note{margin:0}
+.qa .lbl{font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.25rem}
+
+.song{margin-top:2.2rem}
+.song h3{margin-top:0}
+.listen{display:inline-flex;align-items:center;gap:.35rem;font-size:14px;font-weight:650;color:var(--ink-2);text-decoration:none;padding:.3rem .1rem;min-height:36px}
+.listen:hover{color:var(--accent)}
+.listen svg{width:16px;height:16px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem;margin:1.2rem 0}
+.card{background:var(--surface);border-radius:18px;padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.35rem;box-shadow:inset 0 1px 0 oklch(1 0 0/.05)}
+.card .t{font:600 1.2rem/1.2 var(--serif)}
+.card .t .en{display:block;font-size:.8em;color:var(--ink-2);font-weight:500}
+.card .by{font-size:13px;color:var(--ink-3)}
+.card .pair{font-size:.9em;gap:.1rem;grid-template-columns:1fr!important;flex:1}
+.card .btn{margin-top:.5rem;align-self:flex-start;padding:.55rem 1rem;min-height:44px;font-size:15px}
+
+.share{display:grid;gap:1.4rem;align-items:center;grid-template-columns:1fr;justify-items:center;text-align:center;background:var(--surface);border-radius:22px;padding:1.4rem}
+.share img{width:220px;height:220px;border-radius:14px;background:#fff;padding:10px}
+.share .url{font:600 1.1rem/1.3 var(--sans);word-break:break-all}
+@container body (min-width:700px){.share{grid-template-columns:auto 1fr;justify-items:start;text-align:left}.share .actions{justify-content:flex-start}}
+.install{font-size:.9em;color:var(--ink-2)}
+footer{max-width:760px;margin:0 auto;padding:2rem 1.1rem 4rem;text-align:center;color:var(--ink-3);font-size:14px}
+
+/* presentation */
+#show{position:fixed;inset:0;z-index:100;background:oklch(0.17 0.035 275);color:oklch(0.96 0.012 85);display:none;flex-direction:column;--out:oklch(0.83 0.12 70);--in:oklch(0.8 0.1 240);--all:oklch(0.82 0.12 155);--gold:oklch(0.85 0.13 85);--accent:oklch(0.72 0.17 25);user-select:none;-webkit-user-select:none;touch-action:pan-y}
+#show.on{display:flex}
+.sbar{display:flex;align-items:center;gap:.4rem;padding:.6rem max(.8rem,env(safe-area-inset-left));font-size:15px;color:oklch(0.78 0.03 275)}
+.sbar .where{margin-right:auto;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sbar select{font:inherit;color:oklch(0.92 0.02 85);background:oklch(0.25 0.04 275);border:0;border-radius:10px;padding:.45rem .8rem;max-width:42vw;min-height:40px;-webkit-appearance:none;appearance:none}
+#show[data-lang=both] .where .en::before,#show[data-lang=both] .s-kick .en::before,#show[data-lang=both] .hint .en::before{content:" · ";opacity:.7}
+#show[data-lang=both] .s-virtue .en::before{content:" · "}
+.s-cover .small>span{display:block}
+.sbar .seg{background:oklch(0.25 0.04 275)}
+.sbar .seg button{color:oklch(0.78 0.03 275)}
+.sbar .seg button[aria-pressed=true]{background:oklch(0.36 0.05 275);color:oklch(0.97 0.01 85);box-shadow:none}
+.sbar .ib{color:oklch(0.85 0.02 275)}
+.sbar .ib:hover{background:oklch(0.27 0.04 275)}
+.sbar .count{font-variant-numeric:tabular-nums;white-space:nowrap}
+.stage{flex:1;position:relative;overflow:hidden;cursor:pointer}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:2vh 6vw 4vh}
+.sbody{font-size:48px;line-height:1.28}
+.s-kick{font:700 .38em/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:.5em}
+.s-title{font:600 1.5em/1.08 var(--serif)}
+.s-title .en{display:block;font-size:.55em;color:oklch(0.8 0.03 85);font-weight:500;margin-top:.2em}
+.s-tag{font:750 .42em/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.55em;color:oklch(0.72 0.03 275)}
+.s-tag .en::before{content:" / ";opacity:.6}
+#show[data-lang=en] .s-tag .en::before{content:none}
+.s-cols{display:grid;gap:.25em 1.4em}
+#show[data-lang=both] .s-cols.wide{grid-template-columns:1fr 1fr}
+#show[data-lang=both] .s-cols .en{color:oklch(0.82 0.06 85);font-style:italic}
+#show[data-lang=both] .s-cols:not(.wide) .en{font-size:.72em}
+#show[data-lang=es] .en,#show[data-lang=en] .es{display:none!important}
+.s-role-out .s-tag{color:var(--out)}.s-role-in .s-tag{color:var(--in)}.s-role-all .s-tag{color:var(--all)}.s-role-chorus .s-tag{color:var(--gold)}
+.s-role-chorus .s-cols .es{font-weight:600}
+.s-cols.nw>div{white-space:nowrap}
+@media (max-width:640px){.sbar .where,.sbar select{display:none}.sbar{justify-content:flex-end}}
+.s-lit{display:grid;gap:.18em}
+.s-lit .r{color:var(--accent);font-weight:600}
+.s-lit .r::before{content:" — ";color:oklch(0.6 0.03 275);font-weight:400}
+.s-cover{display:flex;align-items:center;gap:6vw;justify-content:center;text-align:left}
+.s-cover img{width:min(34vh,30vw);height:min(34vh,30vw);background:#fff;border-radius:16px;padding:12px;flex:none}
+.s-cover .big{font:600 2.2em/1 var(--serif)}
+.s-cover .small{font-size:.5em;color:oklch(0.82 0.03 85);margin-top:.6em}
+.s-virtue{font:600 1.6em/1.1 var(--serif);color:var(--gold)}
+.s-virtue .en{color:oklch(0.82 0.06 85);font-size:.6em;font-style:normal!important}
+.s-video .btn{font-size:.5em;min-height:auto;padding:.5em 1em;margin-top:.8em;background:var(--accent);color:oklch(0.17 0.035 275)}
+.prog{height:4px;background:oklch(0.25 0.04 275)}
+.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .2s ease-out}
+.hint{position:absolute;bottom:1.2vh;left:0;right:0;text-align:center;font-size:14px;color:oklch(0.6 0.03 275);pointer-events:none;transition:opacity .4s ease-out}
+
+.print-only{display:none}
+@page{size:5.5in 8.5in;margin:.45in .45in .55in}
+@media print{
+  :root{--fs:.68;--bg:#fff;--surface:oklch(0.965 0.01 85);--ink:oklch(0.2 0.03 275);--ink-2:oklch(0.4 0.03 275);--line:oklch(0.85 0.02 85)}
+  body{background:#fff;font-size:11pt}
+  header.top,#show,.actions,.listen,.days,.ib,.no-print,.today{display:none!important}
+  main{max-width:none;padding:0;container-type:normal}
+  .print-only{display:block}
+  .es,.en{display:block!important}
+  .pair{grid-template-columns:1fr!important}
+  .pair>.en{color:var(--ink-2);font-style:italic}
+  .tag .en,.kicker .en{display:inline!important}
+  .tag .en::before{content:"/ "}
+  .kicker .en::before{content:" · "!important}
+  h2 .en{display:block!important}
+  h3 .en{display:inline!important}
+  .virtue.pair{display:flex!important}
+  section.sec{break-before:page;padding-top:0}
+  .sec-head{border-top:0;padding-top:0}
+  .stanza,.lit li,ol.steps li,.card,.note{break-inside:avoid}
+  h3,h4.cue,.sec-head{break-after:avoid}
+  .song>.note{break-before:avoid}
+  .lit{columns:2;column-gap:1.4em;font-size:.86em}
+  .lit li{padding:.25rem 0}
+  .stanza{margin:.8rem 0}
+  .day{display:block!important;break-inside:avoid;margin-bottom:1.4rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}
+  .hero{min-height:7.3in;display:flex;flex-direction:column;justify-content:center}
+  .hero h1{font-size:44pt}
+  .picado{height:70px}
+  .hero .sub span{display:block!important}
+  .cards{grid-template-columns:1fr 1fr;font-size:.92em}
+  .card{padding:.7rem .8rem}
+  .card .btn{display:none}
+  .card .q{display:block!important;font-size:.85em;color:var(--ink-2)}
+  .share{background:none;break-inside:avoid}
+  footer{display:none}
+  a{text-decoration:none}
+}
+.card .q{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#inicio" aria-label="Las Posadas, inicio">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#star"/></svg>
+      <span>Las Posadas</span>
+    </a>
+    <div class="seg" role="group" aria-label="Idioma / Language">
+      <button data-lang="es" aria-pressed="false">ES</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+      <button data-lang="both" aria-pressed="true">ES+EN</button>
+    </div>
+    <button class="ib" id="sizeBtn" aria-label="Tamaño de letra / Text size" title="Tamaño de letra / Text size">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19 8 6l5 13M4.8 14.5h6.4M14 19l3.5-9 3.5 9M15.2 16h4.6"/></svg>
+    </button>
+    <button class="ib" id="themeBtn" aria-label="Modo noche / Night mode" title="Modo noche / Night mode">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+    </button>
+    <button class="ib" data-present aria-label="Pantalla grande / Big screen" title="Pantalla grande / Big screen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+    </button>
+  </div>
+  <nav class="toc one" id="toc" aria-label="Índice / Contents"></nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="inicio">
+    <svg class="picado" id="picado" aria-hidden="true"></svg>
+    <div class="kick"><span class="es">Novena navideña · 16 al 24 de diciembre</span><span class="en">Christmas novena · December 16 to 24</span></div>
+    <h1>Las Posadas</h1>
+    <p class="sub"><span class="es">Oraciones, Pedir Posada, piñata y villancicos.</span><span class="en">Prayers, asking for shelter, piñata and carols.</span></p>
+    <a class="today" href="#reflexion" id="today"></a>
+    <div class="actions">
+      <button class="btn primary" data-present><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span class="es">Pantalla grande</span><span class="en">Big screen</span></button>
+      <a class="btn" href="#compartir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span class="es">Compartir</span><span class="en">Share</span></a>
+      <a class="btn" href="Posadas-Novena-Bilingue.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>PDF</a>
+    </div>
+    <div class="print-only" style="margin-top:2rem">
+      <img src="qr.svg" alt="" style="width:1.6in;height:1.6in">
+      <p style="margin:.4rem 0 0;font-weight:600">hmaniar19.github.io/posadas</p>
+      <p style="margin:.2rem 0 0;color:var(--ink-2)">Escanea para abrirla en tu teléfono · Scan to open it on your phone</p>
+    </div>
+  </section>
+  <div id="book"></div>
+  <section class="sec" id="compartir">
+    <div class="sec-head">
+      <div class="kicker"><span class="es">Para todos</span><span class="en">For everyone</span></div>
+      <h2><span class="es">Compartir y guardar</span><span class="en">Share and save</span></h2>
+    </div>
+    <div class="share">
+      <img src="qr.svg" alt="Código QR de hmaniar19.github.io/posadas" width="220" height="220">
+      <div>
+        <p class="pair" style="margin-top:0"><span class="es">Escaneen el código con la cámara del teléfono para abrir esta guía.</span><span class="en">Scan the code with your phone camera to open this guide.</span></p>
+        <div class="url">hmaniar19.github.io/posadas</div>
+        <div class="actions">
+          <a class="btn primary" id="waShare" target="_blank" rel="noopener">WhatsApp</a>
+          <button class="btn" id="nativeShare" hidden><span class="es">Compartir</span><span class="en">Share</span></button>
+          <button class="btn" id="copyLink"><span class="es">Copiar enlace</span><span class="en">Copy link</span></button>
+          <a class="btn" href="Posadas-Novena-Bilingue.pdf" download><span class="es">Descargar PDF</span><span class="en">Download PDF</span></a>
+        </div>
+        <p class="pair install"><span class="es">Para tenerla como app: en iPhone toquen Compartir y luego «Agregar a inicio»; en Android, el menú ⋮ y «Instalar app». Funciona sin internet una vez abierta.</span><span class="en">To keep it like an app: on iPhone tap Share, then "Add to Home Screen"; on Android, the ⋮ menu, then "Install app". It works offline once opened.</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p class="pair"><span class="es">Oraciones y cantos tradicionales. Reflexiones y traducciones escritas para esta guía.</span><span class="en">Traditional prayers and songs. Reflections and translations written for this guide.</span></p>
+</footer>
+
+<div id="show" role="dialog" aria-modal="true" aria-label="Pantalla grande / Big screen">
+  <div class="sbar">
+    <span class="where" id="sWhere"></span>
+    <select id="sJump" aria-label="Ir a / Go to"></select>
+    <div class="seg" role="group" aria-label="Idioma / Language">
+      <button data-lang="es">ES</button><button data-lang="en">EN</button><button data-lang="both">ES+EN</button>
+    </div>
+    <span class="count" id="sCount"></span>
+    <button class="ib" id="sPrev" aria-label="Anterior / Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button class="ib" id="sNext" aria-label="Siguiente / Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+    <button class="ib" id="sClose" aria-label="Salir / Exit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="stage" id="stage"><div class="slide"><div class="sbody" id="sBody"></div></div><div class="hint" id="sHint"><span class="es">Toquen o usen las flechas para avanzar</span><span class="en">Tap or use the arrow keys to advance</span></div></div>
+  <div class="prog"><i id="sProg"></i></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="star" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="oklch(0.24 0.05 275)"/><path fill="oklch(0.84 0.14 85)" d="M32 7l5.1 14.4 14.9-3.5-8.3 12.9 12.6 8.6-15.2 1.6 1.6 15.2L32 46.6 21.3 56.2l1.6-15.2L7.7 39.4l12.6-8.6L12 17.9l14.9 3.5z"/><circle cx="32" cy="33" r="5.5" fill="oklch(0.62 0.2 25)"/></symbol>
+</defs></svg>
+
+<script src="content.js"></script>
+<script>
+const URL_SITE = 'https://hmaniar19.github.io/posadas/';
+const MONTHS = { es: 'diciembre', en: 'December' };
+const root = document.documentElement;
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const br = s => esc(s).replace(/\n/g, '<br>');
+const yt = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
+const pair = (es, en, tag = 'div', cls = '') => `<${tag} class="pair ${cls}"><span class="es" lang="es">${es}</span><span class="en" lang="en">${en}</span></${tag}>`;
+const pairBlock = (es, en, cls = '') => `<div class="pair ${cls}"><div class="es" lang="es">${es}</div><div class="en" lang="en">${en}</div></div>`;
+const span2 = o => `<span class="es" lang="es">${esc(o.es)}</span><span class="en" lang="en">${esc(o.en)}</span>`;
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5Z"/></svg>';
+
+const store = {
+  get(k, d) { try { return localStorage.getItem('posadas.' + k) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('posadas.' + k, v); } catch {} },
+};
+const params = new URLSearchParams(location.search);
+const state = {
+  lang: ['es', 'en', 'both'].includes(params.get('lang')) ? params.get('lang') : store.get('lang', 'both'),
+  size: +store.get('size', 1),
+  theme: store.get('theme', ''),
+  day: todayDay(),
+};
+
+function todayDay() {
+  const d = new Date();
+  if (d.getMonth() === 11 && d.getDate() >= 16 && d.getDate() <= 24) return d.getDate() - 15;
+  return 0;
+}
+
+function renderBlock(b) {
+  switch (b.t) {
+    case 'p': return pairBlock(esc(b.es), esc(b.en), 'prose');
+    case 'note': return `<div class="note">${pairBlock(esc(b.es), esc(b.en))}</div>`;
+    case 'h': return `<h4 class="cue">${esc(b.es)}</h4>`;
+    case 'st': {
+      const label = b.label || ROLES[b.role];
+      const tag = label ? `<div class="tag">${span2(label)}</div>` : '';
+      const role = b.label ? 'all prayer' : b.role;
+      return `<div class="stanza role-${role.split(' ')[0]}${b.label ? ' prayer' : ''}">${tag}${pairBlock(br(b.es), br(b.en), 'lines')}</div>`;
+    }
+    case 'list': return `<ol class="steps">${b.items.map(([es, en]) => `<li>${pairBlock(esc(es), esc(en))}</li>`).join('')}</ol>`;
+    case 'lit': return `<ul class="lit">${b.items.map(it => {
+      const r = b.resp ? b.resp : [it[2], it[3]];
+      return `<li>${pairBlock(`${esc(it[0])} <span class="r">${esc(r[0])}</span>`, `${esc(it[1])} <span class="r">${esc(r[1])}</span>`)}</li>`;
+    }).join('')}</ul>`;
+    case 'song': {
+      const same = b.title.es === b.title.en;
+      const title = same ? esc(b.title.en) : span2(b.title);
+      return `<div class="song"><h3>${title}</h3><a class="listen" href="${yt(b.q)}" target="_blank" rel="noopener">${PLAY}<span class="es">Escuchar la melodía</span><span class="en">Hear the melody</span></a>${b.note ? `<div class="note">${pairBlock(esc(b.note.es), esc(b.note.en))}</div>` : ''}${b.blocks.map(renderBlock).join('')}</div>`;
+    }
+    case 'video': {
+      const same = b.title.es === b.title.en;
+      return `<div class="card"><div class="t">${same ? esc(b.title.en) : `<span class="es">${esc(b.title.es)}</span><span class="en">${esc(b.title.en)}</span>`}</div><div class="by">${esc(b.by)}</div>${pairBlock(esc(b.es), esc(b.en))}<span class="q">YouTube: «${esc(b.q)}»</span><a class="btn primary" href="${yt(b.q)}" target="_blank" rel="noopener">${PLAY}<span class="es">Cantar</span><span class="en">Sing along</span></a></div>`;
+    }
+    case 'days': return renderDays();
+  }
+  return '';
+}
+
+function renderDays() {
+  const chips = DAYS.map((d, i) => `<button data-day="${i + 1}" aria-pressed="false"${state.day === i + 1 ? ' class="is-today"' : ''}><small><span class="es">Día</span><span class="en">Day</span></small><b>${i + 1}</b><small>${d.date} dic</small></button>`).join('');
+  const panels = DAYS.map((d, i) => `<article class="day" data-panel="${i + 1}">
+    <div class="day-top"><span class="d"><span class="es">Día ${i + 1} · ${d.date} de ${MONTHS.es}</span><span class="en">Day ${i + 1} · ${MONTHS.en} ${d.date}</span></span></div>
+    ${pair(esc(d.es), esc(d.en), 'div', 'virtue')}
+    <div class="scene">${pair(`${esc(d.scene.es)} · <b>${esc(d.ref)}</b>`, `${esc(d.scene.en)} · <b>${esc(d.refEn)}</b>`)}</div>
+    ${pairBlock(esc(d.text.es), esc(d.text.en), 'prose')}
+    <div class="qa">
+      <div class="note"><div class="lbl">${span2({ es: 'Para platicar', en: 'To talk about' })}</div>${pairBlock(esc(d.q.es), esc(d.q.en))}</div>
+      <div class="note"><div class="lbl">${span2({ es: 'Propósito', en: 'Resolution' })}</div>${pairBlock(esc(d.act.es), esc(d.act.en))}</div>
+    </div>
+  </article>`).join('');
+  return `<div class="days one" role="group" aria-label="Día / Day">${chips}</div>${panels}`;
+}
+
+function renderBook() {
+  document.getElementById('book').innerHTML = BOOK.map(s => `<section class="sec" id="${s.id}">
+    <div class="sec-head">
+      <div class="kicker">${span2(s.kicker)}</div>
+      <h2>${span2(s.title)}</h2>
+      ${s.q ? `<a class="listen" href="${yt(s.q)}" target="_blank" rel="noopener">${PLAY}<span class="es">Escuchar la melodía</span><span class="en">Hear the melody</span></a>` : ''}
+    </div>
+    ${s.id === 'favoritos' ? s.blocks.filter(b => b.t !== 'video').map(renderBlock).join('') + `<div class="cards">${s.blocks.filter(b => b.t === 'video').map(renderBlock).join('')}</div>` : s.blocks.map(renderBlock).join('')}
+  </section>`).join('');
+  const toc = [...BOOK.map(s => ({ id: s.id, title: s.title })), { id: 'compartir', title: { es: 'Compartir', en: 'Share' } }];
+  document.getElementById('toc').innerHTML = toc.map(t => `<a href="#${t.id}" data-for="${t.id}">${span2(t.title)}</a>`).join('');
+  document.querySelectorAll('[data-day]').forEach(b => b.addEventListener('click', () => setDay(+b.dataset.day)));
+}
+
+function setDay(n) {
+  state.day = n;
+  document.querySelectorAll('[data-day]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.day === n)));
+  document.querySelectorAll('[data-panel]').forEach(p => p.classList.toggle('on', +p.dataset.panel === n));
+  centerIn(document.querySelector(`[data-day="${n}"]`));
+}
+
+function centerIn(el) {
+  if (!el) return;
+  const box = el.parentElement;
+  box.scrollLeft = el.offsetLeft - box.offsetLeft - (box.clientWidth - el.offsetWidth) / 2;
+}
+
+function renderToday() {
+  const t = todayDay();
+  const el = document.getElementById('today');
+  if (t) {
+    const d = DAYS[t - 1];
+    el.innerHTML = `<span class="num">${t}</span><span><small>${span2({ es: `Hoy · Día ${t} de 9 · ${d.date} de diciembre`, en: `Tonight · Day ${t} of 9 · December ${d.date}` })}</small><b>${span2({ es: d.es, en: d.en })}</b><small>${span2(d.scene)}</small></span>`;
+  } else {
+    el.innerHTML = `<span class="num">9</span><span><b>${span2({ es: 'Nueve noches', en: 'Nine nights' })}</b><small>${span2({ es: 'Elijan el día en «Reflexión del día».', en: 'Pick the night under "Reflection of the day."' })}</small></span>`;
+  }
+}
+
+function picado() {
+  const svg = document.getElementById('picado');
+  const w = 1200, n = 12, fw = w / n;
+  let out = `<path d="M0 6 Q${w / 2} 22 ${w} 6" stroke="var(--ink-3)" stroke-width="2" fill="none"/>`;
+  for (let i = 0; i < n; i++) {
+    const x = i * fw + 6, fwi = fw - 12, top = 6 + 16 * Math.sin(Math.PI * (i + 0.5) / n) * 0.9, h = 64;
+    const zig = [];
+    for (let k = 0; k <= 8; k++) zig.push(`${x + fwi - (fwi * k) / 8},${top + h - (k % 2 ? 0 : 7)}`);
+    out += `<polygon points="${x},${top} ${x + fwi},${top} ${zig.join(' ')}" fill="var(--pp${(i % 6) + 1})"/>`;
+    const cx = x + fwi / 2, cy = top + h / 2;
+    out += `<g fill="var(--bg)"><path d="M${cx} ${cy - 15} l9 15 -9 15 -9 -15z"/><circle cx="${cx - 22}" cy="${cy - 12}" r="4"/><circle cx="${cx + 22}" cy="${cy - 12}" r="4"/><circle cx="${cx - 22}" cy="${cy + 12}" r="4"/><circle cx="${cx + 22}" cy="${cy + 12}" r="4"/><rect x="${cx - 2}" y="${top + 5}" width="4" height="4" transform="rotate(45 ${cx} ${top + 7})"/></g>`;
+  }
+  svg.setAttribute('viewBox', `0 0 ${w} 94`);
+  svg.setAttribute('preserveAspectRatio', 'xMidYMin slice');
+  svg.innerHTML = out;
+}
+
+function applyLang() {
+  root.dataset.lang = state.lang;
+  root.lang = state.lang === 'en' ? 'en' : 'es';
+  document.getElementById('show').dataset.lang = state.lang;
+  document.querySelectorAll('.seg [data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === state.lang)));
+  store.set('lang', state.lang);
+}
+const SIZES = [0.9, 1, 1.15, 1.3, 1.5];
+function applySize() { root.style.setProperty('--fs', SIZES[state.size]); store.set('size', state.size); }
+function applyTheme() { if (state.theme) root.dataset.theme = state.theme; else delete root.dataset.theme; store.set('theme', state.theme); }
+
+/* ---------- big screen ---------- */
+let slides = [], cur = 0;
+const sectionOf = id => BOOK.find(s => s.id === id);
+
+function buildSlides() {
+  const out = [];
+  const t2 = o => ({ es: o.es, en: o.en });
+  out.push({ kind: 'cover', sec: 'inicio', where: { es: 'Las Posadas', en: 'Las Posadas' } });
+  for (const s of BOOK) {
+    const where = t2(s.title);
+    out.push({ kind: 'section', sec: s.id, where, kicker: s.kicker, title: s.title });
+    const push = (b, w) => {
+      if (b.t === 'st') out.push({ kind: 'stanza', sec: s.id, where: w, b });
+      else if (b.t === 'p' || b.t === 'note') out.push({ kind: 'text', sec: s.id, where: w, b });
+      else if (b.t === 'h') out.push({ kind: 'cue', sec: s.id, where: w, b });
+      else if (b.t === 'list') for (let i = 0; i < b.items.length; i += 3) out.push({ kind: 'list', sec: s.id, where: w, items: b.items.slice(i, i + 3), start: i });
+      else if (b.t === 'lit') {
+        const rows = b.items.map(it => b.resp ? [it[0], it[1], b.resp[0], b.resp[1]] : it);
+        for (let i = 0; i < rows.length; i += 6) out.push({ kind: 'lit', sec: s.id, where: w, rows: rows.slice(i, i + 6) });
+      } else if (b.t === 'song') {
+        out.push({ kind: 'section', sec: s.id, where: w, kicker: s.title, title: b.title, song: true });
+        b.blocks.forEach(x => push(x, b.title));
+      } else if (b.t === 'video') out.push({ kind: 'video', sec: s.id, where: w, b });
+      else if (b.t === 'days') out.push({ kind: 'day', sec: s.id, where: w, part: 0 }, { kind: 'day', sec: s.id, where: w, part: 1 }, { kind: 'day', sec: s.id, where: w, part: 2 });
+    };
+    s.blocks.forEach(b => push(b, where));
+  }
+  out.push({ kind: 'cover', sec: 'compartir', where: { es: 'Compartir', en: 'Share' } });
+  return out;
+}
+
+function cols(es, en, extra = '') { return `<div class="s-cols ${extra}"><div class="es" lang="es">${es}</div><div class="en" lang="en">${en}</div></div>`; }
+
+function slideHTML(sl) {
+  const wide = innerWidth / innerHeight > 1.25 ? 'wide' : '';
+  switch (sl.kind) {
+    case 'cover': return `<div class="s-cover"><img src="qr.svg" alt=""><div><div class="s-kick">${span2({ es: 'Novena navideña', en: 'Christmas novena' })}</div><div class="big">Las Posadas</div><div class="small">${span2({ es: 'Síganla en su teléfono:', en: 'Follow along on your phone:' })}<br><b>hmaniar19.github.io/posadas</b></div></div></div>`;
+    case 'section': return `<div class="s-kick">${span2(sl.kicker)}</div><div class="s-title">${sl.title.es === sl.title.en ? esc(sl.title.en) : span2(sl.title)}</div>`;
+    case 'stanza': {
+      const b = sl.b, label = b.label || ROLES[b.role];
+      return `<div class="s-role-${b.label ? 'all' : b.role}">${label ? `<div class="s-tag">${span2(label)}</div>` : ''}${cols(br(b.es), br(b.en), wide + ' nw')}</div>`;
+    }
+    case 'text': return cols(esc(sl.b.es), esc(sl.b.en), wide);
+    case 'cue': return `<div class="s-title" style="font-size:1em">${esc(sl.b.es)}</div>`;
+    case 'list': return `<div style="display:grid;gap:.6em">${sl.items.map(([es, en], i) => `<div style="display:grid;grid-template-columns:1.4em 1fr;gap:.4em"><span style="color:var(--gold);font-family:var(--serif)">${sl.start + i + 1}</span>${cols(esc(es), esc(en), wide)}</div>`).join('')}</div>`;
+    case 'lit': return `<div class="s-lit">${sl.rows.map(r => cols(`${esc(r[0])}<span class="r">${esc(r[2])}</span>`, `${esc(r[1])}<span class="r">${esc(r[3])}</span>`, wide)).join('')}</div>`;
+    case 'video': {
+      const b = sl.b;
+      return `<div class="s-video"><div class="s-kick">${span2({ es: 'Cantar con video', en: 'Sing along' })}</div><div class="s-title">${b.title.es === b.title.en ? esc(b.title.en) : span2(b.title)}</div>${cols(esc(b.es), esc(b.en))}<a class="btn" href="${yt(b.q)}" target="_blank" rel="noopener">${PLAY} YouTube</a></div>`;
+    }
+    case 'day': {
+      const n = state.day || 1, d = DAYS[n - 1];
+      const head = `<div class="s-kick">${span2({ es: `Día ${n} · ${d.date} de diciembre`, en: `Day ${n} · December ${d.date}` })}</div>`;
+      if (sl.part === 0) return `${head}<div class="s-virtue">${span2({ es: d.es, en: d.en })}</div><div style="margin-top:.5em">${cols(`${esc(d.scene.es)} · ${esc(d.ref)}`, `${esc(d.scene.en)} · ${esc(d.refEn)}`)}</div>`;
+      if (sl.part === 1) return `${head}${cols(esc(d.text.es), esc(d.text.en), wide)}`;
+      return `${head}<div class="s-tag" style="color:var(--accent)">${span2({ es: 'Para platicar', en: 'To talk about' })}</div>${cols(esc(d.q.es), esc(d.q.en), wide)}<div class="s-tag" style="color:var(--accent);margin-top:1em">${span2({ es: 'Propósito', en: 'Resolution' })}</div>${cols(esc(d.act.es), esc(d.act.en), wide)}`;
+    }
+  }
+  return '';
+}
+
+function fit() {
+  const body = document.getElementById('sBody');
+  const box = body.parentElement;
+  const cs = getComputedStyle(box);
+  const H = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+  const W = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  let lo = 14, hi = Math.max(24, Math.min(120, H / 10));
+  for (let i = 0; i < 14; i++) {
+    const mid = (lo + hi) / 2;
+    body.style.fontSize = mid + 'px';
+    if (body.scrollHeight <= H && body.scrollWidth <= W + 1) lo = mid; else hi = mid;
+  }
+  body.style.fontSize = lo + 'px';
+}
+
+function show(i) {
+  cur = Math.max(0, Math.min(slides.length - 1, i));
+  const sl = slides[cur];
+  document.getElementById('sBody').innerHTML = slideHTML(sl);
+  document.getElementById('sWhere').innerHTML = span2(sl.where);
+  document.getElementById('sCount').textContent = `${cur + 1} / ${slides.length}`;
+  document.getElementById('sProg').style.width = ((cur + 1) / slides.length * 100) + '%';
+  const sj = document.getElementById('sJump');
+  const secIdx = [...sj.options].reduce((acc, o, k) => (+o.value <= cur ? k : acc), 0);
+  sj.selectedIndex = secIdx;
+  fit();
+}
+
+let wakeLock = null;
+async function present(on) {
+  const el = document.getElementById('show');
+  if (on) {
+    slides = buildSlides();
+    const sj = document.getElementById('sJump');
+    sj.innerHTML = slides.map((s, i) => s.kind === 'section' || (s.kind === 'cover') ? `<option value="${i}">${s.song ? '   ' : ''}${esc(state.lang === 'en' ? (s.title || s.where).en : (s.title || s.where).es)}</option>` : '').join('');
+    const start = startIndexFromScroll();
+    el.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    show(start);
+    if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen().catch(() => {});
+    try { wakeLock = await navigator.wakeLock?.request('screen'); } catch {}
+    setTimeout(() => { document.getElementById('sHint').style.opacity = 0; }, 4000);
+    if (!location.hash.includes('show')) history.replaceState(null, '', '#show');
+  } else {
+    el.classList.remove('on');
+    document.body.style.overflow = '';
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    wakeLock?.release().catch(() => {}); wakeLock = null;
+    const sec = slides[cur]?.sec;
+    history.replaceState(null, '', location.pathname + location.search + (sec ? '#' + sec : ''));
+    if (sec) document.getElementById(sec)?.scrollIntoView();
+  }
+}
+
+function startIndexFromScroll() {
+  let id = 'inicio';
+  for (const s of document.querySelectorAll('main > section, #book > section')) if (s.getBoundingClientRect().top < innerHeight * 0.4) id = s.id;
+  const k = slides.findIndex(s => s.sec === id);
+  return k < 0 ? 0 : k;
+}
+
+function wire() {
+  document.querySelectorAll('.seg [data-lang]').forEach(b => b.addEventListener('click', e => {
+    e.stopPropagation();
+    state.lang = b.dataset.lang; applyLang();
+    if (document.getElementById('show').classList.contains('on')) { const keep = cur; present(true).then(() => show(keep)); }
+  }));
+  document.getElementById('sizeBtn').addEventListener('click', () => { state.size = (state.size + 1) % SIZES.length; applySize(); });
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const dark = state.theme ? state.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    state.theme = dark ? 'light' : 'dark'; applyTheme();
+  });
+  document.querySelectorAll('[data-present]').forEach(b => b.addEventListener('click', () => present(true)));
+  const stage = document.getElementById('stage');
+  let px = null, py = null;
+  stage.addEventListener('pointerdown', e => { px = e.clientX; py = e.clientY; });
+  stage.addEventListener('pointerup', e => {
+    if (e.target.closest('a')) return;
+    const dx = e.clientX - (px ?? e.clientX), dy = e.clientY - (py ?? e.clientY);
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(cur + (dx < 0 ? 1 : -1));
+    else if (Math.abs(dx) < 10 && Math.abs(dy) < 10) show(cur + (e.clientX < innerWidth / 3 ? -1 : 1));
+    px = py = null;
+  });
+  document.getElementById('sPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('sNext').addEventListener('click', () => show(cur + 1));
+  document.getElementById('sClose').addEventListener('click', () => present(false));
+  document.getElementById('sJump').addEventListener('change', e => show(+e.target.value));
+  addEventListener('keydown', e => {
+    if (!document.getElementById('show').classList.contains('on') || e.target.tagName === 'SELECT') return;
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'Escape') present(false);
+  });
+  document.addEventListener('fullscreenchange', () => { if (document.getElementById('show').classList.contains('on')) setTimeout(fit, 60); });
+  addEventListener('resize', () => { if (document.getElementById('show').classList.contains('on')) show(cur); });
+  document.addEventListener('visibilitychange', async () => {
+    if (document.visibilityState === 'visible' && document.getElementById('show').classList.contains('on')) { try { wakeLock = await navigator.wakeLock?.request('screen'); } catch {} }
+  });
+
+  const msg = 'Las Posadas · Novena bilingüe (oraciones, Pedir Posada y villancicos) / Bilingual posada novena with prayers and carols: ' + URL_SITE;
+  document.getElementById('waShare').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
+  const ns = document.getElementById('nativeShare');
+  if (navigator.share) { ns.hidden = false; ns.addEventListener('click', () => navigator.share({ title: 'Las Posadas', text: 'Novena bilingüe · Bilingual novena', url: URL_SITE }).catch(() => {})); }
+  const cp = document.getElementById('copyLink');
+  cp.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(URL_SITE); cp.innerHTML = span2({ es: 'Enlace copiado', en: 'Link copied' }); } catch { prompt('Link', URL_SITE); }
+  });
+
+  const links = [...document.querySelectorAll('#toc a')];
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) if (en.isIntersecting) {
+      links.forEach(a => a.setAttribute('aria-current', String(a.dataset.for === en.target.id)));
+      centerIn(links.find(a => a.dataset.for === en.target.id));
+    }
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  document.querySelectorAll('#book > section, #compartir').forEach(s => io.observe(s));
+}
+
+renderBook();
+renderToday();
+picado();
+applyLang(); applySize(); applyTheme();
+setDay(state.day || 1);
+wire();
+if (params.has('present') || location.hash === '#show') present(true);
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
